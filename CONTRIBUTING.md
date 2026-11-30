@@ -1,0 +1,22 @@
+# Contributing to the TokenSave organization
+
+## Choose the right repository
+
+- Product marketing, homepage, comparisons, benchmarks, blog, changelog and community: `tokensave-website`.
+- Public installation, setup, CLI/MCP, agent, core/plugin user guidance and troubleshooting: `tokensave-docs`.
+- CLI behavior, implementation docs and Rust API: `aovestdipaperino/tokensave`.
+- Core or plugin implementation: the corresponding project repository.
+- Worker/API, Redis, telemetry and secrets: `aovestdipaperino/tokensave-cloud`.
+
+Avoid duplicate docs and cross-repository build dependencies. For coordinated changes, open separate pull requests and link them to each other and their issues.
+
+## Pull requests
+
+1. Read the issue and all acceptance criteria; inspect the target repository's contribution/agent instructions.
+2. Use a focused feature branch and keep commits scoped to that repository.
+3. Test the affected project using its own documented build, tests and links checks.
+4. Verify links, accessibility and version-sensitive claims; identify anything that needs human staging or release verification.
+5. Preserve project history, licenses and attribution. Do not update production DNS, domain claims or secrets.
+6. Describe changes, validation, limitations and rollback considerations in the PR.
+
+Do not close issues until acceptance criteria are met and the corresponding pull request is merged.
