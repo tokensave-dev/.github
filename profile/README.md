@@ -6,7 +6,7 @@ Semantic code intelligence for AI coding agents.
 
 - Product website: [tokensave.dev](https://tokensave.dev/)
 - Technical documentation: [docs.tokensave.dev](https://docs.tokensave.dev/)
-- CLI, MCP server and agent integrations: [aovestdipaperino/tokensave](https://github.com/aovestdipaperino/tokensave)
+- CLI, MCP server and agent integrations: [tokensave-dev/tokensave-cli](https://github.com/tokensave-dev/tokensave-cli)
 - Shared engine: [tokensave-core](https://github.com/tokensave-dev/tokensave-core)
 - Agent integrations: [tokensave-plugins](https://github.com/tokensave-dev/tokensave-plugins)
 
