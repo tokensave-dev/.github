@@ -4,7 +4,7 @@
 
 - Product marketing, homepage, comparisons, benchmarks, blog, changelog and community: `tokensave-website`.
 - Public installation, setup, CLI/MCP, agent, core/plugin user guidance and troubleshooting: `tokensave-docs`.
-- CLI behavior, implementation docs and Rust API: `aovestdipaperino/tokensave`.
+- CLI behavior, implementation docs and Rust API: `tokensave-dev/tokensave-cli`.
 - Core or plugin implementation: the corresponding project repository.
 - Worker/API, Redis, telemetry and secrets: `aovestdipaperino/tokensave-cloud`.
 
