@@ -10,7 +10,7 @@ TokenSave is an open-source code intelligence ecosystem for AI coding agents. Pu
 | [tokensave-docs](https://github.com/tokensave-dev/tokensave-docs) | Astro Starlight technical docs at [docs.tokensave.dev](https://docs.tokensave.dev/) |
 | [tokensave-core](https://github.com/tokensave-dev/tokensave-core) | Shared Rust engine project; currently under development |
 | [tokensave-plugins](https://github.com/tokensave-dev/tokensave-plugins) | Native agent plugin project; packages are planned per its current README |
-| [tokensave](https://github.com/aovestdipaperino/tokensave) | Released CLI, MCP server and agent integrations |
+| [tokensave](https://github.com/tokensave-dev/tokensave-cli) | Released CLI, MCP server and agent integrations |
 | [tokensave-cloud](https://github.com/aovestdipaperino/tokensave-cloud) | Existing website source and telemetry Worker/API, including public counters |
 
 The website and docs link to each other, use independent dependency trees and CI, and do not require a checkout of the other to build. Marketing/editorial material belongs only on the website; technical user guidance belongs only on docs. Repository-specific architecture and Rust API docs remain beside their implementation.
