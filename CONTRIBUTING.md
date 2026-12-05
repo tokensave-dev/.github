@@ -5,6 +5,7 @@
 - Product marketing, homepage, comparisons, benchmarks, blog, changelog and community: `tokensave-dev/tokensave-dev.github.io`.
 - Public installation, setup, CLI/MCP, agent, core/plugin user guidance and troubleshooting: `tokensave-docs`.
 - CLI behavior, implementation docs and Rust API: `tokensave-dev/tokensave-cli`.
+- MCP server, agent hooks and project registry: `tokensave-dev/tokensave-mcp`.
 - Core or plugin implementation: the corresponding project repository.
 - Tree-sitter grammars and runtime: `tokensave-lite-treesitters`, `tree-sitter-grammars-rs` or `tree-sitter-runtime-rs`.
 - Worker/API, Redis, telemetry and secrets: `aovestdipaperino/tokensave-cloud`.

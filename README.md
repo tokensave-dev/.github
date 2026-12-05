@@ -9,7 +9,8 @@ TokenSave is an open-source code intelligence ecosystem for AI coding agents. Pu
 | [tokensave-dev.github.io](https://github.com/tokensave-dev/tokensave-dev.github.io) | Astro product website, served by GitHub Pages at [tokensave.dev](https://tokensave.dev/) |
 | [tokensave-docs](https://github.com/tokensave-dev/tokensave-docs) | Astro Starlight technical docs, served by GitHub Pages at [docs.tokensave.dev](https://docs.tokensave.dev/) |
 | [tokensave-core](https://github.com/tokensave-dev/tokensave-core) | Shared Rust engine extracted from the CLI; early releases on crates.io, public API not yet stable |
-| [tokensave-plugins](https://github.com/tokensave-dev/tokensave-plugins) | Native agent plugin project; packages are planned per its current README |
+| [tokensave-mcp](https://github.com/tokensave-dev/tokensave-mcp) | MCP server, agent hooks and cross-project registry extracted from the CLI; under development, not yet on crates.io |
+| [tokensave-plugins](https://github.com/tokensave-dev/tokensave-plugins) | Native agent plugins; Claude Code plugin in preview, other agents planned per its README |
 | [tokensave-cli](https://github.com/tokensave-dev/tokensave-cli) | Released CLI, MCP server and agent integrations |
 | [tokensave-lite-treesitters](https://github.com/tokensave-dev/tokensave-lite-treesitters) | Lite tier of bundled Tree-sitter grammars used by the CLI |
 | [tree-sitter-grammars-rs](https://github.com/tokensave-dev/tree-sitter-grammars-rs) | Pure-Rust Tree-sitter grammars selected by cargo features; consumed as a git dependency, not on crates.io |
