@@ -1,5 +1,7 @@
 # Website and documentation split implementation plan
 
+> **Status: completed.** All tracking issues are closed. The website ([tokensave.dev](https://tokensave.dev/)) and docs ([docs.tokensave.dev](https://docs.tokensave.dev/)) are live on GitHub Pages. The website repository was later renamed from `tokensave-website` to [`tokensave-dev.github.io`](https://github.com/tokensave-dev/tokensave-dev.github.io). This document is kept as a historical record.
+
 Tracked by [tokensave-dev/.github#1](https://github.com/tokensave-dev/.github/issues/1), with implementation in [tokensave-website#1](https://github.com/tokensave-dev/tokensave-website/issues/1) and [tokensave-docs#1](https://github.com/tokensave-dev/tokensave-docs/issues/1).
 
 ## Repository-scoped work
