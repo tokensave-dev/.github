@@ -2,10 +2,11 @@
 
 ## Choose the right repository
 
-- Product marketing, homepage, comparisons, benchmarks, blog, changelog and community: `tokensave-website`.
+- Product marketing, homepage, comparisons, benchmarks, blog, changelog and community: `tokensave-dev/tokensave-dev.github.io`.
 - Public installation, setup, CLI/MCP, agent, core/plugin user guidance and troubleshooting: `tokensave-docs`.
 - CLI behavior, implementation docs and Rust API: `tokensave-dev/tokensave-cli`.
 - Core or plugin implementation: the corresponding project repository.
+- Tree-sitter grammars and runtime: `tokensave-lite-treesitters`, `tree-sitter-grammars-rs` or `tree-sitter-runtime-rs`.
 - Worker/API, Redis, telemetry and secrets: `aovestdipaperino/tokensave-cloud`.
 
 Avoid duplicate docs and cross-repository build dependencies. For coordinated changes, open separate pull requests and link them to each other and their issues.
