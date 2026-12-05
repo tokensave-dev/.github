@@ -8,12 +8,12 @@ TokenSave is an open-source code intelligence ecosystem for AI coding agents. Pu
 |---|---|
 | [tokensave-dev.github.io](https://github.com/tokensave-dev/tokensave-dev.github.io) | Astro product website, served by GitHub Pages at [tokensave.dev](https://tokensave.dev/) |
 | [tokensave-docs](https://github.com/tokensave-dev/tokensave-docs) | Astro Starlight technical docs, served by GitHub Pages at [docs.tokensave.dev](https://docs.tokensave.dev/) |
-| [tokensave-core](https://github.com/tokensave-dev/tokensave-core) | Shared Rust engine extracted from the CLI; under development, public API not yet stable |
+| [tokensave-core](https://github.com/tokensave-dev/tokensave-core) | Shared Rust engine extracted from the CLI; early releases on crates.io, public API not yet stable |
 | [tokensave-plugins](https://github.com/tokensave-dev/tokensave-plugins) | Native agent plugin project; packages are planned per its current README |
 | [tokensave-cli](https://github.com/tokensave-dev/tokensave-cli) | Released CLI, MCP server and agent integrations |
 | [tokensave-lite-treesitters](https://github.com/tokensave-dev/tokensave-lite-treesitters) | Lite tier of bundled Tree-sitter grammars used by the CLI |
-| [tree-sitter-grammars-rs](https://github.com/tokensave-dev/tree-sitter-grammars-rs) | Pure-Rust Tree-sitter grammars selected by cargo features |
-| [tree-sitter-runtime-rs](https://github.com/tokensave-dev/tree-sitter-runtime-rs) | Rust port of the Tree-sitter C runtime; not yet published |
+| [tree-sitter-grammars-rs](https://github.com/tokensave-dev/tree-sitter-grammars-rs) | Pure-Rust Tree-sitter grammars selected by cargo features; consumed as a git dependency, not on crates.io |
+| [tree-sitter-runtime-rs](https://github.com/tokensave-dev/tree-sitter-runtime-rs) | Rust port of the Tree-sitter C runtime; early release on crates.io |
 | [tokensave-cloud](https://github.com/aovestdipaperino/tokensave-cloud) | Cloudflare Worker telemetry API backing the public token-saved counter (outside this organization) |
 
 The website and docs link to each other, use independent dependency trees and CI, and do not require a checkout of the other to build. Marketing/editorial material belongs only on the website; technical user guidance belongs only on docs. Repository-specific architecture and Rust API docs remain beside their implementation.
