@@ -22,3 +22,36 @@ Avoid duplicate docs and cross-repository build dependencies. For coordinated ch
 6. Describe changes, validation, limitations and rollback considerations in the PR.
 
 Do not close issues until acceptance criteria are met and the corresponding pull request is merged.
+
+## Shared agent policy
+
+[agent-policy.md](agent-policy.md) is the source for organization-wide agent
+policy. The marked copies in each participating root `AGENTS.md` are available
+directly in the checkout. Repository-specific guidance stays outside the marked
+block. The canonical policy describes how to handle overlapping local rules.
+
+Update the canonical file first and run the sync tool against the changed
+checkouts. Review the diffs and submit linked pull requests. The check uses
+local paths and requires no network calls.
+
+```bash
+python3 scripts/sync_agent_policy.py --write AGENTS.md \
+  ../tokensave-cli/AGENTS.md ../tokensave-core/AGENTS.md \
+  ../tokensave-mcp/AGENTS.md ../tokensave-plugins/AGENTS.md \
+  ../tokensave-benchmarks/AGENTS.md
+python3 scripts/sync_agent_policy.py AGENTS.md \
+  ../tokensave-cli/AGENTS.md ../tokensave-core/AGENTS.md \
+  ../tokensave-mcp/AGENTS.md ../tokensave-plugins/AGENTS.md \
+  ../tokensave-benchmarks/AGENTS.md
+python3 -m unittest discover -s scripts
+```
+
+Include the CLI beta checkout's `AGENTS.md` in the same check. Keep its
+branch-specific instructions outside the shared block.
+
+The CLI, Core and MCP use topic files where detailed guidance benefits from
+task-specific loading. Plugins keeps its root policies and the existing
+agent-directory guides. Benchmarks keeps its isolation and reproducibility
+rules in one root guide. Workspace guidance and the website's contributor
+guidance remain compact enough to load at the root. The docs site and grammar
+repositories are outside this synchronization rollout.
