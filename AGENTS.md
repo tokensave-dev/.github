@@ -66,7 +66,32 @@ Announce only what is merged or released. For work that has not shipped yet,
 open the issue now (step 1) and write the post (step 3) when it ships. Open
 the issue when you open the pull request for the change, and link the two.
 
-## Organization-wide GitHub issue label colors
+<!-- BEGIN tokensave-org agent policy -->
+
+## TokenSave organization policies
+
+Keep these policies locally available in each participating repository.
+Apply repository-specific rules alongside these shared rules. When both
+cover the same operation, follow the stricter rule. If they cannot both be
+followed, ask the maintainer to resolve the conflict before acting.
+
+### Repository ownership
+
+- The engine and its public API belong in `tokensave-core`. The shared MCP
+  server and hook behavior belong in `tokensave-mcp`. The CLI and standalone
+  integrations belong in `tokensave-cli` and `tokensave-plugins`, respectively.
+- Benchmarks and recorded measurements belong in `tokensave-benchmarks`.
+  Follow the repository's rules for cross-repository issues, releases, and
+  upstream dependencies.
+
+### Contribution workflow
+
+- Keep changes focused, use Conventional Commits, and follow the destination
+  repository's branch, pull request, and release rules.
+- Review existing issues and changes before opening new ones. Record relevant
+  checks and their results in the pull request.
+
+### Organization-wide GitHub issue label colors
 
 When creating, applying or maintaining issue labels in any `tokensave-dev`
 repository, use the same label names and colors throughout the organization.
@@ -94,3 +119,5 @@ repository, use the same label names and colors throughout the organization.
 - If the integration cannot edit label definitions, report the discrepancy
   and request an authorized GitHub CLI/API or UI action rather than marking it
   as fixed.
+
+<!-- END tokensave-org agent policy -->
