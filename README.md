@@ -12,6 +12,9 @@ TokenSave is an open-source code intelligence ecosystem for AI coding agents. Pu
 | [tokensave-mcp](https://github.com/tokensave-dev/tokensave-mcp) | MCP server, agent hooks and cross-project registry extracted from the CLI; under development, not yet on crates.io |
 | [tokensave-plugins](https://github.com/tokensave-dev/tokensave-plugins) | Native agent plugins; Claude Code plugin in preview, other agents planned per its README |
 | [tokensave-cli](https://github.com/tokensave-dev/tokensave-cli) | Released CLI, MCP server and agent integrations |
+| [tokensave-tui](https://github.com/tokensave-dev/tokensave-tui) | Keyboard-driven Rust terminal UI for monitoring agent activity, exploring code and managing indexed projects |
+| [tokensave-workspace](https://github.com/tokensave-dev/tokensave-workspace) | Shared development workspace for coordinating repositories, Git submodules and build tooling |
+| [tokensave-benchmarks](https://github.com/tokensave-dev/tokensave-benchmarks) | Reproducible benchmarks for indexing performance, retrieval accuracy, token efficiency, resource use and MCP overhead |
 | [tokensave-lite-treesitters](https://github.com/tokensave-dev/tokensave-lite-treesitters) | Lite tier of bundled Tree-sitter grammars used by the CLI |
 | [tree-sitter-grammars-rs](https://github.com/tokensave-dev/tree-sitter-grammars-rs) | Pure-Rust Tree-sitter grammars selected by cargo features; consumed as a git dependency, not on crates.io |
 | [tree-sitter-runtime-rs](https://github.com/tokensave-dev/tree-sitter-runtime-rs) | Rust port of the Tree-sitter C runtime; early release on crates.io |
