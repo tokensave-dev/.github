@@ -55,3 +55,7 @@ agent-directory guides. Benchmarks keeps its isolation and reproducibility
 rules in one root guide. Workspace guidance and the website's contributor
 guidance remain compact enough to load at the root. The docs site and grammar
 repositories are outside this synchronization rollout.
+
+## Rust coding style
+
+For Rust changes, follow the [Rust style guide in AGENTS.md](AGENTS.md#rust-style-guide). It covers which sources are in scope, which rules take precedence, and what authors and reviewers check.
